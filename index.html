@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ganhe de volta quase 2 contas de luz por ano · Arthur Brito, iGreen Alagoas</title>
+<meta name="description" content="Desconto de até 15% na energia com a Conexão Green, sem obra e sem taxa. Também placas solares, seguro auto e licença para ser licenciado. Arthur Brito, licenciado autorizado iGreen Energy, ID 184869, Maceió e Marechal Deodoro.">
+<meta name="theme-color" content="#0B2B20">
+<meta property="og:title" content="Ganhe de volta quase 2 contas de luz por ano">
+<meta property="og:description" content="Conexão Green: até 15% de desconto na energia, sem obra e sem taxa. Fale com Arthur Brito, licenciado iGreen em Alagoas.">
+<meta property="og:image" content="cliente-conta.webp">
+<link rel="icon" href="ic-green.webp">
+<link rel="preload" href="space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Space Grotesk";src:url(space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Inter";src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --forest:#0B2B20;--forest-2:#123B2D;--forest-3:#1A4A39;--lime:#C6F432;--lime-ink:#2F6B12;
+  --paper:#F4F7F2;--ink:#0E1F18;--muted:#4A6358;--on-dark:#CFE0D6;--on-dark-2:#9FBCAE;
+  --sun:#FFB23F;--sea:#2EC4C9;--wa:#25D366;--wa-bg:#ECE5DA;--line:rgba(14,31,24,.12);
+  --hh:72px;--wrap:min(1200px,100% - 48px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (min-width:1024px) and (min-height:720px){html{scroll-snap-type:y mandatory}}
+@media (max-width:1023px),(max-height:719px){html{scroll-snap-type:y proximity}}
+body{font-family:"Inter",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--lime);color:var(--forest)}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{width:var(--wrap);margin-inline:auto}
+.snap{scroll-snap-align:start;min-height:100svh;padding-top:var(--hh)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);color:var(--forest);padding:10px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+.light :focus-visible{outline-color:var(--lime-ink)}
+h1,h2,h3,.disp,.mono,.bill-h strong,.total b,.stamp,.steps li::before,.facts .lines b,footer .big,.row b{font-family:"Space Grotesk","Inter",sans-serif}
+h1,h2,h3{font-weight:700;line-height:1;letter-spacing:-.045em;text-wrap:balance}
+p{text-wrap:pretty}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;touch-action:manipulation;transition:transform .18s var(--ease),box-shadow .25s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-lime{background:var(--lime);color:var(--forest);box-shadow:0 12px 30px -14px rgba(198,244,50,.9)}
+.btn-lime:hover{box-shadow:0 18px 40px -14px rgba(198,244,50,1)}
+.btn-dark{background:var(--forest);color:#fff}
+.btn-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;height:var(--hh);z-index:50;display:flex;align-items:center;background:rgba(11,43,32,.96);backdrop-filter:saturate(1.4) blur(8px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none}
+.brand img{height:28px;width:auto}
+.brand small{font-size:12px;line-height:1.25;color:var(--on-dark-2);border-left:1px solid rgba(255,255,255,.2);padding-left:14px}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a{color:var(--on-dark);text-decoration:none;font-size:15px;font-weight:600}
+.nav a:hover{color:var(--lime)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px;color:var(--forest)}
+@media (max-width:900px){.nav a:not(.btn){display:none}.brand small{display:none}}
+
+/* HERO */
+.hero{background:var(--forest);color:#fff;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;right:-12%;top:8%;width:70vw;max-width:980px;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(198,244,50,.22),rgba(198,244,50,0));pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:center;padding:clamp(24px,5vh,56px) 0}
+.hero h1{font-size:clamp(44px,5.4vw,82px);margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .sub{font-size:clamp(18px,1.4vw,21px);color:var(--on-dark);max-width:40ch;margin-bottom:32px}
+.hero .sub b{color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.also{color:var(--on-dark);font-size:15px}
+.also a{color:#fff;font-weight:700;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:rgba(198,244,50,.6)}
+.also a:hover{text-decoration-color:var(--lime)}
+.trust{display:flex;align-items:center;gap:14px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:var(--on-dark-2);max-width:520px}
+.trust b{color:#fff}
+.mono{width:46px;height:46px;border-radius:50%;background:var(--lime);color:var(--forest);display:grid;place-items:center;font-weight:700;flex:none}
+
+/* the bill */
+.billwrap{position:relative;justify-self:center;width:min(100%,460px);perspective:1400px}
+.bill{position:relative;background:#FBFCF8;color:var(--ink);border-radius:6px 6px 0 0;padding:28px 28px 22px;transform:rotate(2.2deg);transform-origin:50% 0;box-shadow:0 40px 80px -30px rgba(0,0,0,.65),0 2px 0 rgba(0,0,0,.04);transition:transform .6s var(--ease)}
+.bill::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;background:linear-gradient(-45deg,transparent 9px,#FBFCF8 0) 0 0/18px 14px repeat-x,linear-gradient(45deg,transparent 9px,#FBFCF8 0) 0 0/18px 14px repeat-x}
+.billwrap:hover .bill{transform:rotate(.6deg)}
+.bill-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.bill-h strong{font-size:22px;font-weight:700;letter-spacing:.01em;line-height:1.05}
+.bill-h span{font-size:12px;color:var(--muted);text-align:right;line-height:1.3}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-variant-numeric:tabular-nums}
+.row span{font-size:15px;color:var(--muted)}
+.row b{font-size:18px}
+.slide{padding:16px 0 6px}
+.slide label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:transparent;cursor:pointer;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--forest) var(--p,10%),#DCE5DF var(--p,10%))}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:#DCE5DF}
+input[type=range]::-moz-range-progress{height:8px;border-radius:8px;background:var(--forest)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:var(--lime);border:3px solid var(--forest);box-shadow:0 4px 10px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--lime);border:3px solid var(--forest)}
+.total{margin-top:10px;background:var(--forest);color:#fff;border-radius:14px;padding:18px 18px 16px}
+.total small{display:block;font-size:14px;color:var(--on-dark)}
+.total b{display:block;font-size:clamp(44px,4.6vw,60px);font-weight:700;letter-spacing:-.035em;line-height:1;color:var(--lime);font-variant-numeric:tabular-nums;margin:4px 0 14px}
+.months{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-bottom:10px}
+.months i{height:26px;border-radius:4px;background:rgba(255,255,255,.12);position:relative;overflow:hidden}
+.months i::after{content:"";position:absolute;inset:0;background:var(--lime);transform-origin:left;transform:scaleX(var(--f,0));transition:transform .7s var(--ease) calc(var(--d,0)*60ms)}
+.total p{font-size:15px;color:#fff}
+.stamp{position:absolute;top:58px;right:-26px;width:118px;height:118px;border-radius:50%;background:var(--lime);color:var(--forest);display:grid;place-items:center;text-align:center;font-weight:700;line-height:.95;transform:rotate(-14deg);box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+.stamp span{font-size:13px;display:block}
+.stamp b{font-size:34px;letter-spacing:-.03em;display:block}
+.stamp.hit{animation:stamp .45s var(--ease)}
+@keyframes stamp{0%{transform:rotate(-14deg) scale(1)}35%{transform:rotate(-8deg) scale(1.12)}100%{transform:rotate(-14deg) scale(1)}}
+.bill-note{font-size:12px;color:var(--on-dark-2);margin-top:28px;max-width:46ch}
+@media (max-width:1023px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:28px;padding-bottom:48px}
+  .stamp{right:-8px;top:-30px;width:96px;height:96px}.stamp b{font-size:28px}
+  .bill{transform:rotate(1deg)}
+  .hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hl{display:contents}
+  .hero h1{order:1}.hero .sub{order:2;margin-bottom:40px}.billwrap{order:3;margin-bottom:44px}.ctas{order:4}.trust{order:5}
+  .ctas .btn{width:100%}
+  .bill-h span{display:none}
+}
+
+/* HOW */
+.how{display:flex;align-items:center;background:var(--paper)}
+.how .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center;padding:40px 0}
+.how figure{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/5;max-height:calc(100svh - var(--hh) - 80px);justify-self:center;width:100%}
+.how figure img{width:100%;height:100%;object-fit:cover}
+.how h2{font-size:clamp(36px,4vw,60px);margin-bottom:16px}
+.how .lead{font-size:19px;color:var(--muted);max-width:44ch;margin-bottom:36px}
+.steps{list-style:none;padding:0;display:grid;gap:0;margin-bottom:36px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font-size:44px;font-weight:700;line-height:.9;color:var(--forest)}
+.steps b{display:block;font-size:19px;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:#E3EEDF;color:var(--forest)}
+@media (max-width:900px){.how .wrap{grid-template-columns:1fr}.how figure{aspect-ratio:5/4;max-height:none}.how .btn{width:100%}}
+
+/* FEATURES */
+.feat{display:flex;align-items:center}
+.feat .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:center;padding:40px 0}
+.feat-seg .wrap{grid-template-columns:.9fr 1.1fr}
+.feat figure{border-radius:32px;overflow:hidden;aspect-ratio:4/5;max-height:calc(100svh - var(--hh) - 80px);width:100%;justify-self:center}
+.feat figure img{width:100%;height:100%;object-fit:cover}
+.feat figure.art{box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.feat .ic{display:block;width:56px;height:56px;border-radius:16px;background:#000;overflow:hidden;margin-bottom:22px}
+.feat .ic img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.feat h2{font-size:clamp(34px,3.8vw,56px);margin-bottom:16px}
+.feat .lead{font-size:19px;max-width:44ch;margin-bottom:28px}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:32px}
+.ways div{border-radius:20px;padding:18px 20px}
+.ways b{display:block;font-family:"Space Grotesk",sans-serif;font-size:20px;letter-spacing:-.02em;margin-bottom:4px}
+.ways span{font-size:15px}
+.feat-solar{background:#F6EEDF}
+.feat-solar .lead,.feat-solar .ways span{color:#5B4A30}
+.feat-solar .ways div{background:#fff;border:1px solid rgba(184,110,0,.2)}
+.feat-seg{background:var(--forest);color:#fff}
+.feat-seg .lead,.feat-seg .ways span{color:var(--on-dark)}
+.feat-seg .ways div{background:var(--forest-2);border:1px solid rgba(255,255,255,.08)}
+.btn-sea{background:var(--sea);color:var(--forest)}
+@media (max-width:900px){.feat .wrap,.feat-seg .wrap{grid-template-columns:1fr}.feat-solar figure{order:-1;aspect-ratio:5/4}.feat figure{max-height:none}.ways{grid-template-columns:1fr}.feat .btn{width:100%}}
+
+/* CHAT */
+.talk{background:var(--paper);display:flex;align-items:center}
+.talk .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center;padding:32px 0}
+.talk h2{font-size:clamp(36px,4vw,60px);margin-bottom:16px}
+.talk .lead{font-size:19px;color:var(--muted);max-width:34ch;margin-bottom:24px}
+.talk ul{list-style:none;padding:0;display:grid;gap:10px;color:var(--muted);font-size:16px}
+.talk ul li{display:flex;gap:10px;align-items:center}
+.talk ul svg{width:20px;height:20px;color:var(--lime-ink);flex:none}
+.phone{width:min(100%,440px);justify-self:center;background:var(--forest);border-radius:40px;padding:10px;box-shadow:0 50px 90px -40px rgba(11,43,32,.7)}
+.screen{border-radius:32px;overflow:hidden;background:var(--wa-bg);display:flex;flex-direction:column;height:min(640px,calc(100svh - var(--hh) - 64px));min-height:520px}
+.chat-top{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--forest-2);color:#fff}
+.chat-top .mono{width:40px;height:40px;font-size:15px}
+.chat-top b{display:block;font-size:16px;line-height:1.2}
+.chat-top small{font-size:13px;color:var(--on-dark-2)}
+.log{flex:1;overflow-y:auto;padding:16px 14px 8px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth;overscroll-behavior:contain}
+.b{max-width:84%;padding:10px 14px;border-radius:16px;font-size:16px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08);animation:pop .35s var(--ease) both}
+.b.a{background:#fff;align-self:flex-start;border-top-left-radius:4px}
+.b.u{background:#D7F5C2;align-self:flex-end;border-top-right-radius:4px}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}}
+.typing{align-self:flex-start;background:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9AA9A1;animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;animation:pop .35s var(--ease) both}
+.opts button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--forest);background:#fff;font-weight:700;font-size:15px;cursor:pointer;transition:background .15s,transform .15s}
+.opts button:hover{background:#EEF8D6}
+.opts button:active{transform:scale(.96)}
+.consent{background:#fff;border-radius:16px;padding:14px;font-size:13px;color:var(--muted);display:flex;gap:10px;align-items:flex-start;align-self:stretch;animation:pop .35s var(--ease) both}
+.consent input{width:22px;height:22px;flex:none;accent-color:var(--forest);margin-top:1px}
+.composer{display:flex;gap:8px;padding:10px;background:var(--wa-bg);border-top:1px solid rgba(0,0,0,.06)}
+.composer input{flex:1;min-height:50px;border-radius:999px;border:0;padding:0 18px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.composer input:focus{outline:3px solid var(--lime-ink);outline-offset:0}
+.composer input:disabled{background:#F2F2EE}
+.composer button{width:50px;height:50px;border-radius:50%;border:0;background:var(--forest);color:var(--lime);display:grid;place-items:center;cursor:pointer;flex:none}
+.composer button:disabled{opacity:.4;cursor:default}
+.composer button svg{width:22px;height:22px}
+.err-b{background:#FDECEA;color:#8C1D18;align-self:flex-end}
+.final{align-self:stretch;min-height:52px}
+@media (max-width:900px){.talk .wrap{grid-template-columns:1fr}.phone{border-radius:32px;padding:8px}.screen{border-radius:26px;height:600px;min-height:0}}
+
+
+
+/* AUTOCADASTRO */
+.self{background:#EEF5E9;display:flex;align-items:center}
+.self .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,80px);align-items:center;padding:48px 0}
+.self h2{font-size:clamp(34px,3.8vw,56px);margin-bottom:14px}
+.self .lead{font-size:19px;color:var(--muted);max-width:44ch;margin-bottom:28px}
+.snum{list-style:none;padding:0;display:grid;gap:14px;counter-reset:n}
+.snum li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;counter-increment:n;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid var(--line)}
+.snum li::before{content:counter(n);width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--lime);display:grid;place-items:center;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px}
+.snum b{display:block;font-size:17px}
+.snum span{font-size:15px;color:var(--muted)}
+.need{background:var(--forest);color:#fff;border-radius:28px;padding:30px}
+.need h3{font-size:24px;margin-bottom:16px;letter-spacing:-.02em}
+.need ul{list-style:none;padding:0;display:grid;gap:12px;margin-bottom:24px}
+.need li{display:flex;gap:12px;color:var(--on-dark);font-size:16px}
+.need li svg{width:22px;height:22px;color:var(--lime);flex:none}
+.need .btn{width:100%}
+.need small{display:block;margin-top:14px;font-size:13px;color:var(--on-dark-2)}
+.need small a{color:#fff}
+@media (max-width:900px){.self .wrap{grid-template-columns:1fr}}
+
+/* LICENCIADO */
+.lic{background:#06170F;color:#fff;display:flex;align-items:center}
+.lic .wrap{padding:48px 0}
+.lic-top{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:end;margin-bottom:40px}
+.lic h2{font-size:clamp(36px,4.2vw,62px);margin-bottom:16px}
+.lic h2 em{font-style:normal;color:var(--lime)}
+.lic .lead{font-size:19px;color:var(--on-dark);max-width:48ch}
+.price{background:var(--lime);color:var(--forest);border-radius:28px;padding:28px}
+.price small{display:block;font-size:15px;font-weight:700}
+.price b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(44px,4.4vw,60px);letter-spacing:-.04em;line-height:1;margin:6px 0 6px}
+.price p{font-size:15px;margin-bottom:18px}
+.price .btn{width:100%;background:var(--forest);color:#fff}
+.lic-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px}
+.box{background:var(--forest-2);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:26px}
+.box h3{font-size:22px;margin-bottom:16px;letter-spacing:-.02em}
+.gets{list-style:none;padding:0;display:grid;gap:12px}
+.gets li{display:flex;gap:12px;align-items:flex-start;color:var(--on-dark);font-size:16px}
+.gets li b{color:#fff}
+.gets svg{width:22px;height:22px;color:var(--lime);flex:none;margin-top:1px}
+.ladder{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;height:200px;margin:8px 0 14px}
+.ladder div{min-width:0;min-height:64px;overflow:hidden;background:rgba(198,244,50,.14);border:1px solid rgba(198,244,50,.35);border-radius:12px 12px 4px 4px;padding:10px 8px;display:flex;flex-direction:column;justify-content:flex-end}
+.ladder div:last-child{background:var(--lime);color:var(--forest)}
+.ladder b{font-family:"Space Grotesk",sans-serif;font-size:15px;letter-spacing:-.01em}
+.ladder span{font-size:12px;opacity:.85}
+.steps-car{display:grid;gap:10px;margin:4px 0 16px}
+.lv{display:grid;grid-template-columns:96px 1fr auto;grid-template-rows:auto auto;column-gap:14px;align-items:center}
+.lv b{font-family:"Space Grotesk",sans-serif;font-size:17px;grid-row:1}
+.lv span{font-size:12.5px;color:var(--on-dark-2);grid-row:2;grid-column:1}
+.lv i{grid-row:1/3;grid-column:2;height:14px;border-radius:8px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.lv i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:rgba(198,244,50,.55);border-radius:8px}
+.lv.peak i::after{background:var(--lime)}
+.lv em{grid-row:1/3;grid-column:3;font-style:normal;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:19px;color:var(--lime);white-space:nowrap}
+@media (max-width:520px){.lv{grid-template-columns:82px 1fr auto;column-gap:10px}.lv em{font-size:15px}.lv b{font-size:15px}}
+.ex b{color:var(--lime)}
+.lic .fine{font-size:12.5px;color:var(--on-dark-2);margin-top:22px;max-width:110ch}
+@media (max-width:900px){.lic-top,.lic-grid{grid-template-columns:1fr}.ladder{height:170px;gap:4px}.ladder div{padding:8px 4px}.ladder b{font-size:11px}.ladder span{font-size:10px}.box{padding:20px}}
+
+/* TRUST + FAQ */
+.trust-s{background:var(--paper);padding-bottom:56px}
+.trust-s .wrap{padding-top:40px}
+.facts{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:start;margin-bottom:48px}
+.me{margin:0;border-radius:28px;overflow:hidden;box-shadow:0 20px 50px rgba(15,61,46,.18);max-height:calc(100svh - var(--hh) - 60px);aspect-ratio:3/4}.me img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media (max-width:900px){.facts{grid-template-columns:1fr}.me{max-width:420px;max-height:none}}
+.facts h2{font-size:clamp(34px,3.8vw,56px)}
+.facts p{font-size:18px;color:var(--muted)}
+.facts p b{color:var(--ink)}
+.facts .lines{display:grid;gap:0;margin-top:20px}
+.facts .lines div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:16px}
+.facts .lines div:last-child{border-bottom:1px solid var(--line)}
+.facts .lines b{font-weight:700;color:var(--forest);white-space:nowrap}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+details{background:#fff;border-radius:18px;padding:0 20px;border:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;padding:18px 32px 18px 0;position:relative;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:2px;top:24px;width:12px;height:12px;border-right:2.5px solid var(--forest);border-bottom:2.5px solid var(--forest);transform:rotate(45deg);transition:transform .25s var(--ease)}
+details[open] summary::after{transform:rotate(-135deg);top:30px}
+details p{padding:0 0 18px;color:var(--muted);font-size:16px}
+@media (max-width:900px){.facts,.faq{grid-template-columns:1fr}}
+
+footer{background:var(--forest);color:var(--on-dark);padding:64px 0 calc(40px + env(safe-area-inset-bottom));scroll-snap-align:end}
+footer .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:end}
+footer .big{font-size:clamp(44px,6.4vw,100px);font-weight:700;color:#fff;line-height:.92;letter-spacing:-.04em}
+footer .big span{color:var(--lime)}
+footer .side{display:grid;gap:14px;justify-items:start;font-size:15px}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:13px;color:var(--on-dark-2);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:900px){footer .wrap{grid-template-columns:1fr}}
+
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.45);transition:transform .2s var(--ease),opacity .3s}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+.wa-float.hide{opacity:0;pointer-events:none}
+
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .9s var(--ease) both;animation-delay:calc(var(--i,0)*110ms)}
+  .billwrap.rise{animation-name:drop;animation-duration:1.1s}
+  @keyframes rise{from{opacity:0;transform:translateY(28px)}}
+  @keyframes drop{from{opacity:0;transform:translateY(-40px) rotate(-4deg)}}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conversa">Pular para o cadastro</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="M4 12 20 4l-4 16-4-7-8-1Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Início"><img src="logo-igreen.png" alt="iGreen Energy" width="104" height="30"><small>Licenciado autorizado<br>Arthur Brito · ID 184869</small></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#como">Como funciona</a><a href="#mais">Energia solar</a><a href="#seguro">Seguro auto</a><a href="#licenciado">Seja licenciado</a>
+      <a class="btn btn-lime" href="#conversa" data-start="green">Quero meu desconto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero snap" id="inicio" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hl">
+      <h1 id="h1" class="rise">Ganhe de volta quase <em>2 contas de luz</em> por ano.</h1>
+      <p class="sub rise" style="--i:1">Com a Conexão Green você paga <b>até 15% menos na energia</b>. Sem obra, sem placa no telhado e sem taxa para entrar.</p>
+      <div class="ctas rise" style="--i:2">
+        <a class="btn btn-lime" href="#conversa" data-start="green"><svg><use href="#wa"/></svg>Quero meu desconto</a>
+        <span class="also">Grátis para entrar. Cadastro pelo celular em poucos minutos.</span>
+      </div>
+      <div class="trust rise" style="--i:3"><span class="mono" aria-hidden="true">AB</span><span><b>Arthur Brito</b>, licenciado autorizado iGreen Energy em Maceió e Marechal Deodoro. Atendimento do início ao fim pelo WhatsApp.</span></div>
+    </div>
+
+    <div class="billwrap rise" style="--i:1">
+      <div class="bill" role="group" aria-labelledby="bill-t">
+        <div class="bill-h"><strong id="bill-t">Sua conta<br>de luz</strong><span>Simulação<br>Conexão Green</span></div>
+        <div class="slide">
+          <label for="v">Arraste até o valor da sua conta</label>
+          <input type="range" id="v" min="160" max="3000" step="10" value="350" aria-describedby="sy-l">
+        </div>
+        <div class="row"><span>Sua conta hoje</span><b id="vm">R$ 350</b></div>
+        <div class="total">
+          <small id="sy-l">Volta para o seu bolso todo ano, até</small>
+          <b id="sy" aria-live="polite">R$ 636</b>
+          <div class="months" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p>Quase 2 contas de luz por ano. Sem obra e sem taxa para entrar.</p>
+        </div>
+        <div class="stamp" id="stamp" aria-hidden="true"><div><span>até</span><b>15%</b><span>off</span></div></div>
+      </div>
+      <p class="bill-note">Simulação com o desconto máximo. O desconto vale sobre a energia compensada; taxa mínima, iluminação pública e impostos continuam com a distribuidora.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how snap light" id="como" aria-labelledby="c-h">
+  <div class="wrap">
+    <figure><img src="familia-conta.webp" alt="Imagem ilustrativa: família almoçando à mesa enquanto a mãe mostra a conta de luz com desconto" loading="lazy" width="620" height="826"></figure>
+    <div>
+      <h2 id="c-h">Você só me manda a foto da conta.</h2>
+      <p class="lead">A energia vem de usinas solares da iGreen e vira crédito na sua conta. A distribuidora, o medidor e a sua instalação continuam iguais.</p>
+      <ol class="steps">
+        <li><div><b>Foto da conta pelo WhatsApp</b><span>Eu confiro se o seu imóvel tem direito ao desconto.</span></div></li>
+        <li><div><b>Contrato digital pelo celular</b><span>Sem taxa de adesão, sem visita e sem papelada.</span></div></li>
+        <li><div><b>Conta chegando com desconto</b><span>Você acompanha tudo pelo app iGreen Club.</span></div></li>
+      </ol>
+      <a class="btn btn-dark" href="#conversa" data-start="green">Fazer meu cadastro grátis <svg><use href="#arr"/></svg></a>
+      <div class="chips" aria-label="Quem pode"><span>Casas</span><span>Comércios</span><span>Pequenas empresas</span><span>Todo o estado de Alagoas</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="feat feat-solar snap light" id="mais" aria-labelledby="s-h">
+  <div class="wrap">
+    <div>
+      <span class="ic"><img src="ic-placas.webp" alt=""></span>
+      <h2 id="s-h">Quer gerar a sua própria energia? Tem placa solar também.</h2>
+      <p class="lead">Eu faço o seu orçamento a partir da conta de luz e de fotos do telhado. Você escolhe como prefere:</p>
+      <div class="ways">
+        <div><b>Comprar o sistema</b><span>A iGreen cuida do projeto, da instalação e do suporte.</span></div>
+        <div><b>Assinar sem investimento</b><span>A iGreen instala sem custo inicial e, no fim do contrato, o sistema é seu.</span></div>
+      </div>
+      <a class="btn btn-dark" href="#conversa" data-start="solar">Mandar minha conta para orçamento <svg><use href="#arr"/></svg></a>
+    </div>
+    <figure><img src="casa-solar.webp" alt="Casa com placas solares no telhado ao fim da tarde" loading="lazy" width="928" height="1152"></figure>
+  </div>
+</section>
+
+<section class="feat feat-seg snap" id="seguro" aria-labelledby="g-h">
+  <div class="wrap">
+    <figure class="art"><img src="seguro-igreen.webp" alt="Campanha oficial iGreen Seguros com Gusttavo Lima: Tem coisa que é sucesso! Ter iGreen Seguros é uma delas." loading="lazy" width="1080" height="1350"></figure>
+    <div>
+      <span class="ic"><img src="ic-seguro.webp" alt=""></span>
+      <h2 id="g-h">Seguro para o seu carro, com a iGreen Seguros.</h2>
+      <p class="lead">A iGreen Seguros, parceria com a BP Seguradora, também é comigo. Me passe o modelo e o ano do carro e eu te mostro as opções antes de você decidir.</p>
+      <div class="ways">
+        <div><b>Pagamento mensal</b><span>Planos flexíveis para caber no seu orçamento.</span></div>
+        <div><b>Cotação sem compromisso</b><span>Você só contrata se gostar da proposta.</span></div>
+      </div>
+      <a class="btn btn-sea" href="#conversa" data-start="seguro">Cotar com modelo e ano do carro <svg><use href="#arr"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="self snap light" id="cadastro-sozinho" aria-labelledby="a-h">
+  <div class="wrap">
+    <div>
+      <h2 id="a-h">Prefere fazer sozinho? Cadastre-se de casa.</h2>
+      <p class="lead">O cadastro na Conexão Green é todo pelo celular e leva poucos minutos. Você usa o cadastro oficial da iGreen, já com o meu código de licenciado.</p>
+      <ol class="snum">
+        <li><div><b>Separe a conta de luz</b><span>Foto ou PDF da última fatura, com o nome do titular.</span></div></li>
+        <li><div><b>Preencha os dados do titular</b><span>Nome, CPF ou CNPJ, e-mail e telefone.</span></div></li>
+        <li><div><b>Assine com uma selfie</b><span>O próprio titular confirma pelo celular. Sem papel e sem visita.</span></div></li>
+      </ol>
+    </div>
+    <div class="need">
+      <h3>Só precisa disso</h3>
+      <ul>
+        <li><svg><use href="#ok"/></svg>Conta de luz e documento do titular</li>
+        <li><svg><use href="#ok"/></svg>Celular com câmera para a selfie</li>
+      </ul>
+      <a class="btn btn-lime" id="autocad" href="#" target="_blank" rel="noopener">Fazer meu cadastro agora <svg><use href="#arr"/></svg></a>
+      <small>Travou em alguma etapa? <a href="https://wa.me/5582988832752?text=Ol%C3%A1%2C%20Arthur!%20Estou%20fazendo%20meu%20cadastro%20sozinho%20e%20preciso%20de%20ajuda." target="_blank" rel="noopener">Me chama no WhatsApp</a> que eu termino com você.</small>
+    </div>
+  </div>
+</section>
+
+<section class="talk snap light" id="conversa" aria-labelledby="t-h">
+  <div class="wrap">
+    <div>
+      <h2 id="t-h">Seu desconto começa nesta conversa.</h2>
+      <p class="lead">Poucas perguntas rápidas. No final, o WhatsApp abre com tudo pronto e eu te respondo com a sua simulação.</p>
+      <ul>
+        <li><svg><use href="#ok"/></svg>Sem compromisso e sem custo</li>
+        <li><svg><use href="#ok"/></svg>Seus dados só para o seu atendimento</li>
+        <li><svg><use href="#ok"/></svg>Resposta do próprio Arthur</li>
+      </ul>
+    </div>
+    <form class="phone" name="cadastro" id="form" method="POST" data-netlify="true" netlify-honeypot="empresa_site" novalidate>
+      <input type="hidden" name="form-name" value="cadastro">
+      <p class="sr"><label>Não preencha <input name="empresa_site" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="servico"><input type="hidden" name="conta_de_luz"><input type="hidden" name="imovel"><input type="hidden" name="forma_solar"><input type="hidden" name="carro"><input type="hidden" name="nome"><input type="hidden" name="whatsapp"><input type="hidden" name="cidade"><input type="hidden" name="consentimento_lgpd"><input type="hidden" name="experiencia">
+      <div class="screen">
+        <div class="chat-top"><span class="mono" aria-hidden="true">AB</span><div><b>Arthur Brito</b><small>Licenciado iGreen · ID 184869</small></div></div>
+        <div class="log" id="log" role="log" aria-live="polite" aria-label="Conversa com Arthur"></div>
+        <div class="composer">
+          <label class="sr" for="say">Sua resposta</label>
+          <input id="say" disabled placeholder="Escolha uma opção acima" autocomplete="off">
+          <button type="button" id="sayb" disabled aria-label="Enviar resposta"><svg><use href="#send"/></svg></button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="lic snap" id="licenciado" aria-labelledby="l-h">
+  <div class="wrap">
+    <div class="lic-top">
+      <div>
+        <h2 id="l-h">Quer ganhar com energia? <em>Seja licenciado iGreen comigo.</em></h2>
+        <p class="lead">Você oferece desconto na conta de luz, placas solares e seguro auto, e recebe comissão todo mês enquanto seus clientes continuam ativos. Eu te ensino o caminho que uso aqui em Alagoas.</p>
+      </div>
+      <div class="price">
+        <small>Licença anual iGreen Connect</small>
+        <b>R$ 1.997</b>
+        <p>à vista, ou 12x de R$ 197,41 no cartão. Renovação: R$ 1.197 por ano.</p>
+        <a class="btn" href="#conversa" data-start="licenca"><svg><use href="#wa"/></svg>Quero ser licenciado</a>
+      </div>
+    </div>
+    <div class="lic-grid">
+      <div class="box">
+        <h3>O que você recebe</h3>
+        <ul class="gets">
+          <li><svg><use href="#ok"/></svg><span><b>Plataforma iGreen Connect</b> com todo o portfólio: Conexão Green, solar, seguros e mais.</span></li>
+          <li><svg><use href="#ok"/></svg><span><b>Treinamento completo</b> na iGreen Academy.</span></li>
+          <li><svg><use href="#ok"/></svg><span><b>Acompanhamento do Arthur</b> nos primeiros clientes: scripts, anúncios e prospecção.</span></li>
+          <li><svg><use href="#ok"/></svg><span><b>Renda recorrente:</b> a comissão cai todo mês enquanto o cliente paga a conta.</span></li>
+          <li><svg><use href="#ok"/></svg><span><b>Do seu jeito:</b> pelo celular, de casa ou visitando comércios, no seu horário.</span></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Plano de carreira</h3>
+        <div class="steps-car" aria-label="Plano de carreira: ganho aproximado por nível">
+          <div class="lv"><b>Sênior</b><span>10 mil kWh</span><i style="--w:12%"></i><em>≈ R$ 290/mês</em></div>
+          <div class="lv"><b>Gestor</b><span>50 mil kWh</span><i style="--w:26%"></i><em>≈ R$ 1.450/mês</em></div>
+          <div class="lv"><b>Executivo</b><span>150 mil kWh</span><i style="--w:44%"></i><em>≈ R$ 4.350/mês</em></div>
+          <div class="lv"><b>Diretor</b><span>500 mil kWh</span><i style="--w:70%"></i><em>≈ R$ 14.500/mês</em></div>
+          <div class="lv peak"><b>Acionista</b><span>1 milhão kWh</span><i style="--w:100%"></i><em>≈ R$ 29.000/mês</em></div>
+        </div>
+        
+      </div>
+    </div>
+    <p class="fine">Valores aproximados de comissão recorrente própria, sem bônus, sem equipe e sem campanhas: carteira do nível × tarifa de Alagoas (R$ 0,81/kWh) × 90% (cliente com 10% de desconto) × 4% de comissão, com a meta mensal de 5 conexões (PRO) atingida; a comissão só é paga enquanto o cliente está ativo e adimplente. Atividade autônoma, sem vínculo empregatício e sem garantia de ganhos: a renda depende das suas vendas e pode ser zero. Valores, metas e percentuais são definidos pela iGreen Energy e podem mudar. Contratação fora de estabelecimento comercial tem direito de arrependimento em 7 dias.</p>
+  </div>
+</section>
+
+<section class="trust-s snap light" id="duvidas" aria-labelledby="q-h">
+  <div class="wrap">
+    <div class="facts">
+      <figure class="me"><img src="arthur-apresentacao.webp" alt="Arthur Brito, licenciado autorizado iGreen Energy, ID 184869" loading="lazy" width="720" height="960"></figure>
+      <div>
+      <div>
+        <h2 id="q-h">Dá para confiar? Dá. E dá para conferir.</h2>
+        <p style="margin-top:16px">Eu sou <b>Arthur Brito, licenciado autorizado iGreen Energy, ID 184869</b>. Tudo é assinado por contrato digital, e você pode tirar qualquer dúvida comigo antes.</p>
+      </div>
+      <div class="lines">
+        <div><span>Clientes conectados no Brasil</span><b>+1 milhão</b></div>
+        <div><span>Usinas solares em operação</span><b>+1.000</b></div>
+        <div><span>Fundação, em Uberlândia (MG)</span><b>2021</b></div>
+        <div><span>Base legal da geração compartilhada</span><b>Lei 14.300/2022</b></div>
+      </div>
+      <a class="btn btn-dark" href="#conversa" data-start="green" style="margin-top:24px">Falar com o Arthur <svg><use href="#arr"/></svg></a>
+      </div>
+    </div>
+    <div class="faq">
+      <details><summary>Preciso instalar alguma coisa para ter o desconto?</summary><p>Não. Na Conexão Green não tem obra, placa no telhado nem troca de medidor. A distribuidora continua a mesma.</p></details>
+      <details><summary>Por que vou receber duas faturas?</summary><p>Uma é da iGreen, pela energia compensada já com o desconto. A outra é da distribuidora, com taxa mínima, iluminação pública e impostos.</p></details>
+      <details><summary>Quem pode ter o desconto?</summary><p>Casas e pequenos negócios em baixa tensão, nas áreas atendidas. Não se aplica a quem tem tarifa social nem a quem já gera energia solar no imóvel.</p></details>
+      <details><summary>Como funciona a cotação do seguro auto?</summary><p>Você me passa modelo, ano e CEP de onde o carro dorme. Eu faço a cotação na iGreen Seguros e te mostro coberturas e valores antes de qualquer contratação.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Cada mês sem desconto <span>não volta</span>.</p>
+    <div class="side">
+      <img src="logo-igreen.png" alt="iGreen Energy" width="104" height="30" style="height:28px;width:auto">
+      <p>Arthur Brito · Licenciado autorizado iGreen Energy · ID 184869<br>Maceió e Marechal Deodoro, Alagoas · atendimento em todo o Brasil</p>
+      <a class="btn btn-lime" href="#conversa" data-start="green"><svg><use href="#wa"/></svg>Quero meu desconto</a>
+    </div>
+    <div class="legal"><span>Desconto de 10% a 15% sobre a energia compensada, conforme a tabela vigente da sua região.</span><span><a href="https://wa.me/5582988832752" target="_blank" rel="noopener">WhatsApp (82) 98883-2752</a> · <a href="https://instagram.com/igreen.marechal" target="_blank" rel="noopener">Instagram @igreen.marechal</a></span></div>
+  </div>
+</footer>
+
+<a class="wa-float" id="waf" href="https://wa.me/5582988832752" target="_blank" rel="noopener" aria-label="Conversar com Arthur no WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+const WHATSAPP="5582988832752", DESCONTO=15;
+const brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+
+/* link oficial de autocadastro da iGreen com o ID 184869: cole aqui */
+const AUTOCADASTRO="";
+const ac=document.getElementById("autocad");
+ac.href=AUTOCADASTRO||"https://wa.me/5582988832752?text="+encodeURIComponent("Olá, Arthur! Quero fazer meu cadastro sozinho. Me manda o link oficial?");
+
+/* ---- conta de luz ---- */
+const v=document.getElementById("v"),vm=document.getElementById("vm"),sy=document.getElementById("sy"),stamp=document.getElementById("stamp");
+const months=[...document.querySelectorAll(".months i")];
+let simTouched=false;v.addEventListener("input",()=>{simTouched=true},{once:true});
+let shown=630,raf;
+function tween(to){cancelAnimationFrame(raf);if(reduce){sy.textContent=brl(to);shown=to;return}
+  const from=shown,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3);shown=Math.round(from+(to-from)*e);sy.textContent=brl(shown);if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+function calc(){const val=+v.value,m=Math.round(val*DESCONTO/100);vm.textContent=brl(val);tween(m*12);
+  v.style.setProperty("--p",((val-v.min)/(v.max-v.min)*100)+"%");}
+v.addEventListener("input",calc);
+v.addEventListener("change",()=>{stamp.classList.remove("hit");void stamp.offsetWidth;stamp.classList.add("hit")});
+calc();
+/* 15% x 12 = 1,8 conta: enche os meses */
+const fills=[1,.8];
+function fillMonths(){months.forEach((m,i)=>{m.style.setProperty("--d",i);m.style.setProperty("--f",fills[i]??0)})}
+setTimeout(fillMonths,reduce?0:900);
+
+/* ---- conversa ---- */
+const form=document.getElementById("form"),log=document.getElementById("log"),say=document.getElementById("say"),sayb=document.getElementById("sayb");
+const F=n=>form.elements[n];
+const data={};let started=false,awaiting=null,pendingPre=null;
+const wait=ms=>new Promise(r=>setTimeout(r,reduce?0:ms));
+function bubble(text,who){const d=document.createElement("div");d.className="b "+who;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+async function arthur(text){const t=document.createElement("div");t.className="typing";t.setAttribute("aria-hidden","true");t.innerHTML="<i></i><i></i><i></i>";log.appendChild(t);log.scrollTop=log.scrollHeight;await wait(Math.min(1100,350+text.length*12));t.remove();bubble(text,"a")}
+function choose(list){return new Promise(res=>{const w=document.createElement("div");w.className="opts";list.forEach(o=>{const b=document.createElement("button");b.type="button";b.textContent=o;b.onclick=()=>{w.remove();bubble(o,"u");res(o)};w.appendChild(b)});log.appendChild(w);log.scrollTop=log.scrollHeight;w.querySelector("button").focus({preventScroll:true})})}
+function ask(ph,opts={}){return new Promise(res=>{say.disabled=false;sayb.disabled=false;say.value="";say.placeholder=ph;say.type=opts.type||"text";say.inputMode=opts.mode||"text";say.autocomplete=opts.ac||"off";say.focus({preventScroll:true});
+  awaiting=val=>{const err=opts.check&&opts.check(val);if(err){bubble(err,"a err-b");return}
+    say.disabled=true;sayb.disabled=true;say.value="";say.placeholder="Escolha uma opção acima";awaiting=null;bubble(opts.show?opts.show(val):val,"u");res(val)}})}
+function submitSay(){if(awaiting&&say.value.trim())awaiting(say.value.trim())}
+sayb.onclick=submitSay;say.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing){e.preventDefault();submitSay()}});
+say.addEventListener("input",()=>{if(say.inputMode==="numeric"&&say.type==="tel"){let d=say.value.replace(/\D/g,"").slice(0,11);say.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d}});
+
+const LABEL={"Desconto na conta de luz":"green","Placas solares":"solar","Seguro do carro":"seguro","Quero ser licenciado":"licenca"};
+const START={green:"Desconto na conta de luz",solar:"Placas solares",seguro:"Seguro do carro",licenca:"Ser licenciado"};
+async function run(pre){
+  pre=pre||pendingPre;
+  if(started)return;started=true;log.innerHTML="";
+  await arthur("Oi! Eu sou o Arthur, licenciado iGreen aqui em Alagoas.");
+  let pick;
+  if(pre){await arthur("Vi que você quer saber sobre "+START[pre].toLowerCase()+". Vamos lá?");pick=START[pre];bubble(pick,"u")}
+  else{await arthur("O que você quer resolver hoje?");pick=await choose(Object.keys(LABEL))}
+  const p=pre||LABEL[pick];data.servico={green:"Conexão Green",solar:"Placas solares",seguro:"Seguro auto",licenca:"Ser licenciado"}[p];
+  if(p==="green"||p==="solar"){
+    if(simTouched){const x=+v.value;data.conta_de_luz="Simulador: "+brl(x);await arthur(`Vi na simulação que a sua conta fica em torno de ${brl(x)}. Isso pode voltar até ${brl(Math.round(x*DESCONTO/100)*12)} por ano para você.`)}
+    else{await arthur("Quanto vem a sua conta de luz, mais ou menos?");
+    data.conta_de_luz=await choose(["Até R$ 300","R$ 300 a R$ 800","R$ 800 a R$ 3.000","Acima de R$ 3.000"]);}
+  }
+  if(p==="green"){await arthur("É para a sua casa ou para um negócio?");data.imovel=await choose(["Minha casa","Meu negócio"]);await arthur("Ótimo, tem tudo para dar certo.")}
+  if(p==="solar"){await arthur("Você prefere comprar o sistema ou assinar sem investimento inicial?");data.forma_solar=await choose(["Comprar","Assinar","Ainda não sei"])}
+  if(p==="licenca"){await arthur("Que bom! Hoje você trabalha com vendas?");data.experiencia=await choose(["Sim, já vendo","Não, quero começar","Quero renda extra"]);await arthur("Perfeito. Eu te explico a licença, os ganhos e o plano de carreira sem enrolação.")}
+  if(p==="seguro"){await arthur("Qual é o modelo e o ano do carro?");data.carro=await ask("Ex.: Onix 2021",{check:v=>v.length<3?"Me diz o modelo e o ano, por favor.":null})}
+  await arthur("Como posso te chamar?");
+  data.nome=await ask("Seu nome",{ac:"given-name",check:v=>v.length<2?"Digite seu nome, por favor.":null});
+  const first=data.nome.split(" ")[0];
+  await arthur(`Prazer, ${first}! Qual o seu WhatsApp com DDD?`);
+  data.whatsapp=await ask("(82) 99999-9999",{type:"tel",mode:"numeric",ac:"tel-national",check:v=>v.replace(/\D/g,"").length<10?"Esse número parece incompleto. Coloque com o DDD.":null});
+  await arthur("E a sua cidade?");
+  data.cidade=await ask("Ex.: Maceió",{ac:"address-level2",check:v=>v.length<2?"Digite sua cidade, por favor.":null});
+  await arthur("Pronto! Último passo: confirme abaixo e eu recebo tudo no WhatsApp.");
+  const c=document.createElement("label");c.className="consent";c.innerHTML='<input type="checkbox" id="lgpd"><span>Autorizo Arthur Brito, licenciado autorizado iGreen Energy, a me contatar e usar estes dados só para apresentar as soluções iGreen, conforme a LGPD.</span>';log.appendChild(c);
+  const b=document.createElement("button");b.type="submit";b.className="btn btn-lime final";b.innerHTML='<svg><use href="#wa"/></svg>Enviar e abrir o WhatsApp';log.appendChild(b);log.scrollTop=log.scrollHeight;
+}
+function msgFor(){const n=data.nome.split(" ")[0];
+  if(data.servico==="Ser licenciado")return `Olá, Arthur! Sou ${n}, de ${data.cidade}. Quero saber como ser licenciado iGreen. ${data.experiencia}.`;
+  if(data.servico==="Conexão Green")return `Olá, Arthur! Sou ${n}, de ${data.cidade}. Quero meu desconto na Conexão Green. Conta de luz: ${data.conta_de_luz} (${data.imovel.toLowerCase()}).`;
+  if(data.servico==="Placas solares")return `Olá, Arthur! Sou ${n}, de ${data.cidade}. Quero um orçamento de placas solares. Conta de luz: ${data.conta_de_luz}. Preferência: ${data.forma_solar.toLowerCase()}.`;
+  return `Olá, Arthur! Sou ${n}, de ${data.cidade}. Quero cotar o seguro do meu carro: ${data.carro}.`}
+form.addEventListener("submit",async e=>{
+  e.preventDefault();const box=document.getElementById("lgpd");
+  if(!box||!data.cidade)return;
+  if(!box.checked){bubble("Marque a autorização acima para eu poder te chamar.","a err-b");box.focus();return}
+  Object.entries(data).forEach(([k,val])=>{if(F(k))F(k).value=val});F("consentimento_lgpd").value="sim";
+  const url=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msgFor())}`;
+  const win=window.open(url,"_blank");
+  const btn=log.querySelector(".final");btn.disabled=true;
+  try{await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(form)).toString()})}catch(_){}
+  if(!win)location.href=url;
+  btn.remove();box.closest("label").remove();
+  await arthur(`Recebi, ${data.nome.split(" ")[0]}! Agora é só tocar em enviar no WhatsApp que eu te respondo.`);
+  const a=document.createElement("a");a.className="btn btn-dark final";a.href=url;a.target="_blank";a.rel="noopener";a.textContent="Abrir o WhatsApp de novo";log.appendChild(a);log.scrollTop=log.scrollHeight;
+});
+document.querySelectorAll("[data-start]").forEach(a=>a.addEventListener("click",()=>{pendingPre=a.dataset.start;setTimeout(()=>run(pendingPre),reduce?0:700)}));
+new IntersectionObserver((es,o)=>{es.forEach(en=>{if(en.isIntersecting){o.disconnect();setTimeout(()=>run(null),300)}})},{threshold:.5}).observe(form);
+
+/* botão flutuante some na conversa */
+const waf=document.getElementById("waf");
+new IntersectionObserver(es=>es.forEach(en=>waf.classList.toggle("hide",en.isIntersecting)),{threshold:.3}).observe(document.getElementById("conversa"));
+</script>
+</body>
+</html>
