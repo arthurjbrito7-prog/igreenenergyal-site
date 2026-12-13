@@ -2,6 +2,12 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18590424827"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M7N6CVJM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18590424827');window.AW_SEND_TO='AW-18590424827/MUnzCP6GqcsdEPu9zaBF';
+window.waConv=function(origem){try{gtag('event','whatsapp_click',{origem:origem});if(window.AW_SEND_TO)gtag('event','conversion',{send_to:window.AW_SEND_TO});}catch(e){}};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)waConv(a.id||'link');},true);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ganhe de volta quase 2 contas de luz por ano · Arthur Brito, licenciado iGreen</title>
 <meta name="description" content="Desconto de até 15% na energia com a Conexão Green, sem obra e sem taxa. Também placas solares, seguro auto e licença para ser licenciado. Arthur Brito, licenciado autorizado iGreen Energy, ID 184869. Atendimento online em todo o Brasil.">
@@ -637,7 +643,7 @@ form.addEventListener("submit",async e=>{
   if(!box.checked){bubble("Marque a autorização acima para eu poder te chamar.","a err-b");box.focus();return}
   Object.entries(data).forEach(([k,val])=>{if(F(k))F(k).value=val});F("consentimento_lgpd").value="sim";
   const url=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msgFor())}`;
-  const win=window.open(url,"_blank");
+  window.waConv&&waConv("chat");const win=window.open(url,"_blank");
   const btn=log.querySelector(".final");btn.disabled=true;
   try{await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(form)).toString()})}catch(_){}
   if(!win)location.href=url;
