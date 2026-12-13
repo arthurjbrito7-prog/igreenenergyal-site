@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://igreenenergyal.com.br/sitemap.xml
